@@ -1,0 +1,200 @@
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #0b1020;
+    color: white;
+}
+
+header {
+    background: #12182b;
+    padding: 25px;
+    text-align: center;
+    border-bottom: 2px solid #8b5cf6;
+}
+
+header h1 {
+    color: #a78bfa;
+    font-size: 36px;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+nav a:hover {
+    color: #a78bfa;
+}
+
+#intro {
+    background: linear-gradient(135deg, #161d40, #482080);
+    text-align: center;
+    padding: 90px 30px;
+}
+
+#intro h2 {
+    font-size: 38px;
+    color: white;
+}
+
+#intro p {
+    max-width: 750px;
+    margin: 20px auto 35px;
+    line-height: 1.8;
+}
+
+section {
+    max-width: 1200px;
+    margin: 30px auto;
+    padding: 35px;
+}
+
+h2 {
+    color: #a78bfa;
+    font-size: 28px;
+    text-align: center;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: #192139;
+    padding: 30px 20px;
+    border: 1px solid #39365c;
+    border-radius: 15px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-7px);
+    border-color: #a78bfa;
+    box-shadow: 0 0 20px #8b5cf650;
+}
+
+.card h3 {
+    color: #c4b5fd;
+}
+
+.card p {
+    color: #cbd5e1;
+    line-height: 1.6;
+}
+
+button, .btn {
+    display: inline-block;
+    background: #7c3aed;
+    color: white;
+    padding: 13px 25px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    text-decoration: none;
+}
+
+button:hover, .btn:hover {
+    background: #9333ea;
+}
+
+#agent-box {
+    max-width: 750px;
+    margin: auto;
+    background: #192139;
+    padding: 30px;
+    border-radius: 15px;
+    border: 1px solid #8b5cf6;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 15px;
+    margin: 10px 0;
+    border: 1px solid #46506b;
+    border-radius: 8px;
+    background: #0b1020;
+    color: white;
+    font-size: 16px;
+}
+
+#response {
+    margin-top: 20px;
+    color: #c4b5fd;
+    line-height: 1.7;
+}
+
+form {
+    max-width: 650px;
+    margin: auto;
+}
+
+textarea {
+    min-height: 120px;
+}
+
+#contactMessage {
+    text-align: center;
+    color: #86efac;
+}
+
+footer {
+    background: #12182b;
+    text-align: center;
+    padding: 25px;
+    color: #94a3b8;
+    border-top: 1px solid #39365c;
+}
+
+@media (max-width: 600px) {
+    section {
+        padding: 20px;
+    }
+
+    #intro h2 {
+        font-size: 27px;
+    }
+
+    nav {
+        gap: 15px;
+    }
+}
+
+#games .card {
+    min-width: 0;
+    overflow: hidden;
+}
+
+#games .card img {
+    display: block;
+    width: 100% !important;
+    max-width: 100% !important;
+    height: 160px !important;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+body {
+    overflow-x: hidden;
+}
